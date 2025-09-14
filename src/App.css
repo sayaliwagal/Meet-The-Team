@@ -1,0 +1,106 @@
+*{
+    margin: 0;
+    padding: 0;
+    font-family: "Cossette Titre", sans-serif;
+    font-weight: 700;
+    font-style: normal;
+
+}
+
+.main{
+    box-sizing: border-box;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    justify-content: center;
+    align-items: center;
+}
+
+.mainHeading {
+    font-size: 40px;
+    font-weight: 600;
+    padding: 10px;
+    margin: 0 20px;
+}
+
+.teamList{
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    gap: 40px;
+    margin: 10px;
+    flex-wrap: wrap;
+}
+
+.teamCard {
+    width: 250px;
+    height: 300px;
+    border-radius: 50px;
+    display: flex;
+    background: linear-gradient(to bottom, #c51a8c 50%, #fff 50%);
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    border: 5px solid #5b1ac5;
+    box-shadow: rgba(224, 46, 240, 0.4) 5px 5px, rgba(240, 46, 170, 0.3) 10px 10px, rgba(208, 46, 240, 0.2) 15px 15px, rgba(240, 46, 170, 0.1) 20px 20px, rgba(224, 46, 240, 0.05) 25px 25px;
+}
+
+.teamCardImage{
+    width: 120px;
+    width: 120px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 5px;
+    margin: 10px;
+    background: linear-gradient(0deg, #c51a8c, #5b1ac5);
+}
+
+.teamCardImage img {
+    width: 100%;
+    height: 100%;
+    border-radius: 50%;
+    border: 3px solid white;
+    object-fit: cover;
+}
+
+.teamCardImage:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 20px rgba(197, 26, 140, 0.6);
+  transition: 0.3s;
+}
+
+
+.title {
+    font-size: 20px;
+    font-weight: 600;
+}
+
+.role {
+    font-size: 18px;
+    font-weight: 400;
+}
+
+/* Tablet Screen  */
+
+@media (max-width: 768px) {
+   .mainHeading{
+       font-size: 32px;
+    }
+    
+    .teamList {
+        justify-content: center;
+        gap: 20px;
+    }
+    
+   
+    
+    .title {
+        font-size: 18px;
+    }
+    
+    .role {
+        font-size: 16px;
+    }
+}
